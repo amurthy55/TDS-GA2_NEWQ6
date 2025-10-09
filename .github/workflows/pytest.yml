@@ -20,5 +20,5 @@ jobs:
           pip install pytest
           pip install -e .
 
-      - name: Run pytest
+      - name: pytest
         run: pytest
