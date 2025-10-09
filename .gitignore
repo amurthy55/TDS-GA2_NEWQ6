@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Eggs
+*.egg-info/
+*.egg
+.eggs/
+
+# Build artifacts
+build/
+dist/
+*.so
+
+# Environment
+.env
+.venv
+venv/
+ENV/
+env/
+venv.bak/
+ENV.bak/
+
+# IDE
+.idea/
+.vscode/
+
+# Other
+.DS_Store
